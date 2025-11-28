@@ -1,0 +1,55 @@
+# Node / Yarn
+node_modules/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.pnp.js
+
+# Expo
+.expo/
+.expo-shared/
+.expo/web-build/
+.expo/*
+
+# Expo Router (may create cache files)
+.expo-dev-client/
+
+# Metro bundler cache
+.cache/
+metro-cache/
+
+# React Native build artifacts (Expo might generate for custom dev clients)
+build/
+dist/
+
+# Environment files (keep secrets out of git)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: if using Detox
+artifacts/
+.detox/
+
